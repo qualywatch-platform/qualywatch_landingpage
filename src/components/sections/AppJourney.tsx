@@ -4,9 +4,9 @@ const screens = [
   { src: "/app-formulaire-client.jpg", statusBarBg: "#FBFBFB" },
   { src: "/app-client-merci.jpg", statusBarBg: "#FBF3EE" },
   { src: "/app-mobile-avis.jpg" },
-  { src: "/app-mobile-detail.jpg", statusBarBg: "#75746F", statusBarText: "#FFFFFF" },
-  { src: "/app-equipe-assignation.jpg", statusBarBg: "#757575", statusBarText: "#FFFFFF" },
-  { src: "/app-client-validation.jpg", statusBarBg: "#0F0F1A", statusBarText: "#FFFFFF" },
+  { src: "/app-parcours-detail.jpg", statusBarBg: "#F6F4EF" },
+  { src: "/app-parcours-assignation.jpg", statusBarBg: "#F5F5F5" },
+  { src: "/app-parcours-validation.jpg", statusBarBg: "#F8F9FA" },
   { src: "/app-client-confirmation.jpg", statusBarBg: "#F4F4F5" },
 ];
 

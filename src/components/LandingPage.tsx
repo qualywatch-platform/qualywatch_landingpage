@@ -17,6 +17,7 @@ import { Pricing } from "@/components/sections/Pricing";
 import { Security } from "@/components/sections/Security";
 import { FAQ } from "@/components/sections/FAQ";
 import { AppStores } from "@/components/sections/AppStores";
+import { News } from "@/components/sections/News";
 import { Contact } from "@/components/sections/Contact";
 import { CTA } from "@/components/sections/CTA";
 import { SectionReveal } from "@/components/SectionReveal";
@@ -71,6 +72,9 @@ export function LandingPage({ locale }: { locale: Locale }) {
         </SectionReveal>
         <SectionReveal delay={100}>
           <AppStores locale={locale} />
+        </SectionReveal>
+        <SectionReveal delay={80}>
+          <News locale={locale} />
         </SectionReveal>
         <SectionReveal delay={120}>
           <Contact locale={locale} />

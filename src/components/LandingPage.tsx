@@ -8,6 +8,7 @@ import { CustomerPromise } from "@/components/sections/CustomerPromise";
 import { ProductTourBento } from "@/components/sections/ProductTourBento";
 import { FeatureIndex } from "@/components/sections/FeatureIndex";
 import { Steps } from "@/components/sections/Steps";
+import { AppJourney } from "@/components/sections/AppJourney";
 import { Sectors } from "@/components/sections/Sectors";
 import { ProductQR } from "@/components/sections/ProductQR";
 import { ApiAccess } from "@/components/sections/ApiAccess";
@@ -43,6 +44,9 @@ export function LandingPage({ locale }: { locale: Locale }) {
         </SectionReveal>
         <SectionReveal delay={80}>
           <Steps locale={locale} />
+        </SectionReveal>
+        <SectionReveal delay={80}>
+          <AppJourney locale={locale} />
         </SectionReveal>
         <SectionReveal delay={100}>
           <Sectors locale={locale} />

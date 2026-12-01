@@ -28,6 +28,7 @@ export const metadata: Metadata = {
 };
 
 const groups: { label: string; eyebrow: string; filter: BlogPost["category"] }[] = [
+  { label: "Nouveautés", eyebrow: "Dans QualyWatch", filter: "nouveaute" },
   { label: "Guides piliers", eyebrow: "Hubs · Référence", filter: "pilier" },
   { label: "Comparatifs", eyebrow: "Choisir le bon outil", filter: "comparatif" },
   { label: "Alternatives", eyebrow: "Migrer vers Qualywatch", filter: "alternative" },

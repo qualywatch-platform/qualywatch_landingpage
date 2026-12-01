@@ -1,32 +1,34 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Outfit, DM_Sans, JetBrains_Mono, Permanent_Marker } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
-const display = Outfit({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+// Fonts are shipped with the site: a build never depends on Google Fonts.
+const display = localFont({
+  src: "../fonts/outfit-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-display",
   display: "swap",
 });
 
-const body = DM_Sans({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+const body = localFont({
+  src: "../fonts/dm-sans-latin-wght-normal.woff2",
+  weight: "100 1000",
   variable: "--font-body",
   display: "swap",
 });
 
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
+const mono = localFont({
+  src: "../fonts/jetbrains-mono-latin-wght-normal.woff2",
+  weight: "100 800",
   variable: "--font-mono",
   display: "swap",
 });
 
-const marker = Permanent_Marker({
-  subsets: ["latin"],
-  weight: ["400"],
+const marker = localFont({
+  src: "../fonts/permanent-marker-latin-400-normal.woff2",
+  weight: "400",
   variable: "--font-marker",
   display: "swap",
 });

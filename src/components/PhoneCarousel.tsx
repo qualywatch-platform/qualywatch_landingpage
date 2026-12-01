@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
-import { IPhoneFrame } from "@/components/IPhoneFrame";
+import { IPhone17Frame } from "@/components/IPhone17Frame";
 
 export type CarouselPhone = {
   src: string;
@@ -156,7 +156,7 @@ export function PhoneCarousel({ phones, start = 0, labels }: { phones: CarouselP
           onPointerMove={(e) => {
             const st = state.current;
             if (!st.dragging) return;
-            const moved = -(e.clientX - drag.current.x) / 230;
+            const moved = -(e.clientX - drag.current.x) / 300;
             const dt = Math.max(1, e.timeStamp - drag.current.time) / 1000;
             st.position += moved;
             st.velocity = Math.max(-5, Math.min(5, moved / dt));
@@ -175,8 +175,8 @@ export function PhoneCarousel({ phones, start = 0, labels }: { phones: CarouselP
                 className="absolute left-1/2 top-6 [backface-visibility:hidden] will-change-transform"
                 style={{ transform: s.transform, opacity: s.opacity, zIndex: s.zIndex }}
               >
-                <IPhoneFrame src={phone.src} alt={phone.alt} statusBarBg={phone.statusBarBg} statusBarText={phone.statusBarText} size="sm" />
-                <p className="mt-7 text-center text-[15px] font-medium text-[#6E6E73]">{phone.label}</p>
+                <IPhone17Frame src={phone.src} alt={phone.alt} statusBarBg={phone.statusBarBg} statusBarText={phone.statusBarText} className="w-[var(--phone)]" />
+                <p className="mt-8 text-center text-base font-medium text-[#6E6E73]">{phone.label}</p>
               </div>
             );
           })}

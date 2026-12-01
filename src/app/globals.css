@@ -218,18 +218,19 @@ html, body {
   box-shadow: 0 24px 48px -24px rgba(23, 18, 14, 0.25);
 }
 
-/* Ring of phones (PhoneCarousel): --ring is its radius */
+/* Ring of phones (PhoneCarousel): --ring is its radius, --phone the phone width */
 .phone-ring {
-  --ring: 530px;
-  height: 590px;
-  perspective: 1300px;
+  --phone: 280px;
+  --ring: 690px;
+  height: 710px;
+  perspective: 1700px;
   perspective-origin: 50% 45%;
 }
 @media (min-width: 1024px) {
-  .phone-ring { --ring: 560px; height: 600px; }
+  .phone-ring { --phone: 300px; --ring: 720px; height: 750px; }
 }
 @media (min-width: 1280px) {
-  .phone-ring { --ring: 590px; height: 640px; }
+  .phone-ring { --phone: 330px; --ring: 800px; height: 810px; }
 }
 
 /* "Un QR code sur vos produits": each photo settles in with a slow zoom

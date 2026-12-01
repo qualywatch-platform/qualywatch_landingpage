@@ -11,10 +11,11 @@ type ClientPhoto = {
   offset: string;
 };
 
+// The shop photo stands in for the two others until they arrive.
 const photos: ClientPhoto[] = [
-  { src: null, icon: Store, note: "bottom-4 left-4", offset: "" },
-  { src: null, icon: Landmark, note: "top-4 right-4", offset: "sm:mt-16" },
-  { src: null, icon: Building2, note: "bottom-4 left-4", offset: "sm:mt-6" },
+  { src: "/client-commerce.jpg", icon: Store, note: "bottom-4 left-4", offset: "" },
+  { src: "/client-commerce.jpg", icon: Landmark, note: "top-4 right-4", offset: "sm:mt-16" },
+  { src: "/client-commerce.jpg", icon: Building2, note: "bottom-4 left-4", offset: "sm:mt-6" },
 ];
 
 const contentByLocale = {
@@ -61,7 +62,7 @@ export function Clients({ locale = "fr" }: { locale?: "fr" | "en" }) {
               <li key={item.name} className={photo.offset}>
                 <div className="product-tile relative aspect-[4/5] overflow-hidden rounded-[24px] bg-[#FBD9BF] sm:aspect-[3/5]">
                   {photo.src ? (
-                    <Image src={photo.src} alt={item.alt} fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 100vw" className="product-tile-img object-cover" />
+                    <Image src={photo.src} alt={item.alt} fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 100vw" className="product-tile-img object-cover object-[30%_50%]" />
                   ) : (
                     <div className="flex h-full flex-col items-center justify-center gap-3 text-ink/70">
                       <photo.icon className="h-10 w-10" strokeWidth={1.5} aria-hidden />

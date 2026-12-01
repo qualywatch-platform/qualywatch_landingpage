@@ -12,7 +12,8 @@ export type BlogCategory =
   | "comparatif"
   | "alternative"
   | "guide-sectoriel"
-  | "tutoriel";
+  | "tutoriel"
+  | "nouveaute";
 
 export type BlogPost = {
   slug: string;
@@ -33,6 +34,19 @@ export const SITE_URL = "https://www.qualywatch.com";
 export const BLOG_BASE = `${SITE_URL}/blog`;
 
 export const blogPosts: BlogPost[] = [
+  // ============== NOUVEAUTÉS ==============
+  {
+    slug: "sms-resolution-avis-client",
+    title: "Nouveau : votre client confirme la résolution par SMS",
+    description:
+      "Quand une réclamation est traitée, QualyWatch peut envoyer un SMS au client. Il confirme en un geste si son problème est résolu.",
+    category: "nouveaute",
+    categoryLabel: "Nouveauté",
+    date: "2026-12-01",
+    readingTime: 3,
+    keywords: ["SMS satisfaction client", "résolution réclamation client", "SMS client Sénégal", "suivi réclamation SMS"],
+    related: ["gestion-feedback-client-guide-complet", "comment-collecter-feedback-qr-code"],
+  },
   // ============== PILIERS ==============
   {
     slug: "gestion-feedback-client-guide-complet",

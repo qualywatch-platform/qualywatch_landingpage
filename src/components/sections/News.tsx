@@ -5,14 +5,14 @@ const contentByLocale = {
   fr: {
     title: "Les dernières nouvelles.",
     award: {
-      tag: "Distinction",
+      tag: "Octobre 2026 · Distinction",
       panel: "Lingeer Tech",
       panelSub: "Concours de l'ADEPME",
       title: "QualyWatch, lauréate du concours Lingeer Tech",
       text: "Notre plateforme fait partie des lauréats du concours Lingeer Tech, porté par l'ADEPME au Sénégal.",
     },
     industry: {
-      tag: "Nouveau",
+      tag: "Août 2026 · Produit",
       title: "QualyWatch Industrie : un QR code sur chaque produit",
       text: "Vos clients scannent l'emballage pour donner un avis, signaler un problème ou poser une question. Vous suivez chaque lot et êtes alerté dès que les retours négatifs s'accumulent.",
       link: "Découvrir le QR code produit",
@@ -22,14 +22,14 @@ const contentByLocale = {
   en: {
     title: "Latest news.",
     award: {
-      tag: "Award",
+      tag: "October 2026 · Award",
       panel: "Lingeer Tech",
       panelSub: "ADEPME competition",
       title: "QualyWatch wins at the Lingeer Tech competition",
       text: "Our platform is among the winners of the Lingeer Tech competition, run by ADEPME in Senegal.",
     },
     industry: {
-      tag: "New",
+      tag: "August 2026 · Product",
       title: "QualyWatch Industry: a QR code on every product",
       text: "Customers scan the packaging to leave a review, report a problem or ask a question. You follow each batch and are alerted as soon as negative reports build up.",
       link: "Discover the product QR code",

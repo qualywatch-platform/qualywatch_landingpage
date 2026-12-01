@@ -218,6 +218,20 @@ html, body {
   box-shadow: 0 24px 48px -24px rgba(23, 18, 14, 0.25);
 }
 
+/* Ring of phones (PhoneCarousel): --ring is its radius */
+.phone-ring {
+  --ring: 530px;
+  height: 590px;
+  perspective: 1300px;
+  perspective-origin: 50% 45%;
+}
+@media (min-width: 1024px) {
+  .phone-ring { --ring: 560px; height: 600px; }
+}
+@media (min-width: 1280px) {
+  .phone-ring { --ring: 590px; height: 640px; }
+}
+
 /* "Un QR code sur vos produits": each photo settles in with a slow zoom
    when the section appears (staggered by --d), then zooms on hover */
 .product-tile-zoom {

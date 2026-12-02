@@ -75,18 +75,18 @@ export function CustomerPromise({ locale = "fr" }: { locale?: "fr" | "en" }) {
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-text-dim">{c.intro}</p>
         </div>
 
-        <ul className="reveal-children mt-14 grid gap-5 sm:grid-cols-2 lg:mt-16">
+        <ul className="reveal-children mt-10 grid grid-cols-2 gap-3 sm:mt-14 sm:gap-5 lg:mt-16">
           {c.items.map((it, i) => (
             <li
               key={it.title}
-              className={`reveal-item reveal-delay-${i + 1} flex gap-5 rounded-2xl border border-orange/15 bg-white p-7 lg:p-9`}
+              className={`reveal-item reveal-delay-${i + 1} flex flex-col gap-3 rounded-2xl border border-orange/15 bg-white p-4 sm:flex-row sm:gap-5 sm:p-7 lg:p-9`}
             >
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-orange sm:h-12 sm:w-12">
                 <it.icon className="h-5 w-5 text-white" strokeWidth={1.9} aria-hidden />
               </span>
               <div>
-                <h3 className="font-display text-xl font-semibold text-text lg:text-2xl">{it.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-text-dim lg:text-base">{it.text}</p>
+                <h3 className="font-display text-base font-semibold leading-tight text-text sm:text-xl lg:text-2xl">{it.title}</h3>
+                <p className="mt-1.5 text-[13px] leading-snug text-text-dim sm:mt-2 sm:text-[15px] sm:leading-relaxed lg:text-base">{it.text}</p>
               </div>
             </li>
           ))}

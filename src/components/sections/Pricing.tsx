@@ -236,11 +236,11 @@ export function Pricing({ locale = "fr" }: { locale?: Locale }) {
           }
         />
 
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
+        <div className="no-scrollbar -mx-6 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 pt-4 sm:mx-0 sm:mt-14 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 sm:pt-0 lg:mt-20 lg:grid-cols-4">
           {plans.map((p) => (
             <div
               key={p.name}
-              className={`relative flex flex-col rounded-lg bg-bg p-7 ${
+              className={`relative flex w-[82%] shrink-0 snap-center flex-col rounded-lg bg-bg p-7 sm:w-auto ${
                 p.highlighted ? "border-2 border-orange-deep" : "border border-card-border"
               }`}
             >

@@ -62,8 +62,8 @@ export function News({ locale = "fr" }: { locale?: "fr" | "en" }) {
       <div className="mx-auto max-w-7xl">
         <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-text sm:text-5xl">{c.title}</h2>
 
-        <div className="mt-12 grid gap-6 lg:mt-14 lg:grid-cols-3">
-          <article className="flex flex-col overflow-hidden rounded-[28px] border border-card-border bg-card">
+        <div className="no-scrollbar -mx-6 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 lg:mx-0 lg:mt-14 lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0">
+          <article className="flex w-[85%] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] sm:w-[60%] lg:w-auto border border-card-border bg-card">
             <div className="flex aspect-[16/10] flex-col justify-center bg-ink p-7">
               <p className="text-xs font-medium text-white/75">{c.sms.sender}</p>
               <p className="mt-2 rounded-2xl rounded-bl-md bg-white px-4 py-3 text-[14px] leading-snug text-ink">
@@ -81,7 +81,7 @@ export function News({ locale = "fr" }: { locale?: "fr" | "en" }) {
             </div>
           </article>
 
-          <article className="flex flex-col overflow-hidden rounded-[28px] border border-card-border bg-card">
+          <article className="flex w-[85%] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] sm:w-[60%] lg:w-auto border border-card-border bg-card">
             <div className="flex aspect-[16/10] flex-col justify-between bg-gradient-to-br from-[#FF8A2B] to-[#E3600A] p-7">
               <Award className="h-12 w-12 text-ink sm:h-14 sm:w-14" strokeWidth={1.6} aria-hidden />
               <div>
@@ -96,7 +96,7 @@ export function News({ locale = "fr" }: { locale?: "fr" | "en" }) {
             </div>
           </article>
 
-          <article className="product-tile flex flex-col overflow-hidden rounded-[28px] border border-card-border bg-card">
+          <article className="product-tile flex w-[85%] shrink-0 snap-center flex-col overflow-hidden rounded-[28px] sm:w-[60%] lg:w-auto border border-card-border bg-card">
             <div className="relative aspect-[16/10] overflow-hidden bg-[#F7A867]">
               <Image src="/produit-jus-bouteilles.jpg" alt={c.industry.alt} fill sizes="(min-width: 1024px) 33vw, 100vw" className="product-tile-img object-cover object-[50%_85%]" />
             </div>

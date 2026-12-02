@@ -218,13 +218,27 @@ html, body {
   box-shadow: 0 24px 48px -24px rgba(23, 18, 14, 0.25);
 }
 
+/* Horizontal rows that scroll by finger on phones */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Feature ticker on phones: the list is written twice and slides by half its width */
+.ticker-track { animation: marquee 28s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker { overflow-x: auto; }
+  .ticker-track { animation: none; }
+}
+
 /* Ring of phones (PhoneCarousel): --ring is its radius, --phone the phone width */
 .phone-ring {
-  --phone: 280px;
-  --ring: 690px;
-  height: 710px;
+  --phone: 230px;
+  --ring: 560px;
+  height: 590px;
   perspective: 1700px;
   perspective-origin: 50% 45%;
+}
+@media (min-width: 640px) {
+  .phone-ring { --phone: 280px; --ring: 690px; height: 710px; }
 }
 @media (min-width: 1024px) {
   .phone-ring { --phone: 300px; --ring: 720px; height: 750px; }

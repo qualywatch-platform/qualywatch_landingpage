@@ -54,7 +54,7 @@ const contentByLocale = {
 export function ProductTourBento({ locale = "fr" }: { locale?: "fr" | "en" }) {
   const c = contentByLocale[locale];
   return (
-    <section id="fonctionnalites" className="relative isolate bg-[#F5F5F7] px-4 py-24 sm:px-6 lg:px-16 lg:py-32">
+    <section id="fonctionnalites" className="relative isolate overflow-x-clip bg-[#F5F5F7] px-4 py-24 sm:px-6 lg:px-16 lg:py-32">
       {/* The whole motif, stretched over the section and kept faint */}
       <div aria-hidden className="absolute inset-0 -z-10 bg-[url(/motif-tour.jpg)] bg-cover bg-center bg-no-repeat opacity-[0.08]" />
       <div className="mx-auto max-w-6xl">
@@ -69,15 +69,15 @@ export function ProductTourBento({ locale = "fr" }: { locale?: "fr" | "en" }) {
         </div>
 
         {/* The phones open like a fan on scroll and run on behind the cards below */}
-        <FanOnScroll className="relative mx-auto mt-16 flex h-[420px] max-w-3xl items-start justify-center sm:h-[520px] lg:mt-20">
-          <div className="absolute left-1/2 top-10 hidden -translate-x-[115%] sm:block">
+        <FanOnScroll className="relative mx-auto mt-12 flex h-[640px] max-w-3xl origin-top scale-[0.6] items-start justify-center max-sm:-mb-[256px] sm:mt-16 sm:h-[520px] sm:scale-100 lg:mt-20">
+          <div className="absolute left-1/2 top-10 -translate-x-[115%]">
             <div className="tour-fan-left">
               <div className="tour-float tour-float-2">
                 <IPhoneFrame src="/app-mobile-detail.jpg" alt={c.detailAlt} statusBarBg="#75746F" statusBarText="#FFFFFF" />
               </div>
             </div>
           </div>
-          <div className="absolute left-1/2 top-10 hidden translate-x-[15%] sm:block">
+          <div className="absolute left-1/2 top-10 translate-x-[15%]">
             <div className="tour-fan-right">
               <div className="tour-float tour-float-3">
                 <IPhoneFrame src="/app-equipe-assignation.jpg" alt={c.assign.alt} statusBarBg="#757575" statusBarText="#FFFFFF" />

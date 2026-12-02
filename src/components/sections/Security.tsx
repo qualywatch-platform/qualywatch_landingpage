@@ -42,12 +42,12 @@ export function Security({ locale = "fr" }: { locale?: "fr" | "en" }) {
           <h2 className="font-display text-3xl font-semibold leading-[1.15] tracking-tight text-ink sm:text-4xl">{c.title}</h2>
           <p className="text-base leading-relaxed text-text-dim lg:text-lg">{c.intro}</p>
         </div>
-        <div className="mt-14 grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-8 sm:mt-14 sm:gap-x-12 sm:gap-y-10 lg:mt-20 lg:grid-cols-4">
           {c.items.map((it) => (
             <div key={it.title} className="flex flex-col gap-3 border-t border-orange/25 pt-6">
               <it.icon className="h-5 w-5 shrink-0 text-orange-deep" strokeWidth={1.8} aria-hidden />
-              <h3 className="font-display mt-1 text-base font-semibold text-ink">{it.title}</h3>
-              <p className="text-[15px] leading-relaxed text-text-dim">{it.desc}</p>
+              <h3 className="font-display mt-1 text-[15px] font-semibold leading-tight text-ink sm:text-base">{it.title}</h3>
+              <p className="text-[13px] leading-snug text-text-dim sm:text-[15px] sm:leading-relaxed">{it.desc}</p>
             </div>
           ))}
         </div>

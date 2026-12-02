@@ -38,15 +38,19 @@ export function Steps({ locale = "fr" }: { locale?: "fr" | "en" }) {
           </h2>
           <p className="text-base leading-relaxed text-white/65 lg:text-lg">{c.intro}</p>
         </div>
-        <ol className="reveal-children relative mt-14 grid gap-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-8">
+        <ol className="reveal-children relative mt-10 grid gap-8 sm:mt-14 sm:grid-cols-2 sm:gap-10 lg:mt-16 lg:grid-cols-4 lg:gap-8">
           <span aria-hidden className="absolute left-6 right-6 top-6 hidden h-px bg-white/15 lg:block" />
           {c.steps.map((s, i) => (
-            <li key={s.title} className={`reveal-item reveal-delay-${i + 1} relative`}>
-              <span className="relative flex h-12 w-12 items-center justify-center rounded-full bg-orange font-display text-base font-semibold tabular-nums text-white">
+            <li key={s.title} className={`reveal-item reveal-delay-${i + 1} relative flex gap-4 sm:block`}>
+              {/* Phones: a line links the steps */}
+              {i < c.steps.length - 1 && <span aria-hidden className="absolute bottom-[-2rem] left-5 top-10 w-px bg-white/20 sm:hidden" />}
+              <span className="relative flex h-10 w-10 shrink-0 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-orange font-display text-base font-semibold tabular-nums text-white">
                 {i + 1}
               </span>
-              <h3 className="font-display mt-6 text-lg font-semibold text-white">{s.title}</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-white/65">{s.desc}</p>
+              <div>
+                <h3 className="font-display mt-2 text-lg font-semibold text-white sm:mt-6">{s.title}</h3>
+                <p className="mt-1 text-[15px] leading-relaxed text-white/65 sm:mt-2">{s.desc}</p>
+              </div>
             </li>
           ))}
         </ol>

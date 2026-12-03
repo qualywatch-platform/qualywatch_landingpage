@@ -133,17 +133,17 @@ export function ProductQR({ locale = "fr" }: { locale?: "fr" | "en" }) {
           </div>
         </div>
 
-        <div className="mt-14 grid border-t border-card-border sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+        <div className="mt-14 grid grid-cols-2 border-t border-card-border lg:mt-16 lg:grid-cols-4">
           {c.points.map((p, i) => (
             <div
               key={p.title}
-              className={`flex flex-col gap-3 border-b border-card-border py-8 sm:px-6 lg:border-b-0 lg:py-10 ${
-                i === 0 ? "sm:pl-0" : "lg:border-l"
-              } ${i % 2 === 1 ? "sm:border-l" : ""}`}
+              className={`flex flex-col gap-2 border-b border-card-border py-6 sm:gap-3 sm:py-8 lg:border-b-0 lg:px-6 lg:py-10 ${
+                i % 2 === 1 ? "border-l pl-3 sm:pl-6" : "pr-3 sm:pr-6"
+              } ${i === 0 ? "lg:pl-0" : "lg:border-l"}`}
             >
               <IconTile icon={p.icon} />
-              <h3 className="font-display mt-2 text-lg font-semibold text-text">{p.title}</h3>
-              <p className="text-[15px] leading-relaxed text-text-dim">{p.desc}</p>
+              <h3 className="font-display mt-1 text-[15px] font-semibold leading-tight text-text sm:mt-2 sm:text-lg">{p.title}</h3>
+              <p className="text-[13px] leading-snug text-text-dim sm:text-[15px] sm:leading-relaxed">{p.desc}</p>
             </div>
           ))}
         </div>

@@ -827,8 +827,9 @@ export default function ApiDocsPage() {
                     </li>
                   </ul>
                   <p className="mt-3 text-[13px] text-text-dim">
-                    Après 3 échecs consécutifs, le webhook est désactivé et une notification est
-                    envoyée à l&apos;administrateur du compte.
+                    Après 10 envois échoués d&apos;affilée, le webhook est désactivé. L&apos;URL doit
+                    être en HTTPS et pointer vers une adresse publique sur internet : les adresses
+                    locales ou de réseau privé sont refusées.
                   </p>
                 </div>
               </section>

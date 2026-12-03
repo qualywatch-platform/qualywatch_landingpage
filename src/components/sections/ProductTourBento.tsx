@@ -92,30 +92,30 @@ export function ProductTourBento({ locale = "fr" }: { locale?: "fr" | "en" }) {
         </FanOnScroll>
 
         {/* Bento pair */}
-        <div className="relative z-10 grid gap-5 lg:grid-cols-2">
+        <div className="relative z-10 grid grid-cols-2 gap-3 sm:gap-5">
           {/* Hides the middle phone in the gap between the two cards */}
-          <div aria-hidden className="absolute inset-y-0 left-1/2 -z-10 hidden w-6 -translate-x-1/2 bg-[#F5F5F7] lg:block" />
-          <article className="tour-card flex flex-col overflow-hidden rounded-[32px] bg-gradient-to-b from-[#FF8A2B] to-[#E3600A] text-center">
-            <div className="px-8 pt-12 sm:px-12">
-              <h3 className="font-display text-3xl font-bold leading-tight text-white sm:text-4xl">{c.collect.title}</h3>
-              <p className="mx-auto mt-4 max-w-md text-[17px] leading-relaxed text-white/90">{c.collect.text}</p>
+          <div aria-hidden className="absolute inset-y-0 left-1/2 -z-10 hidden w-6 -translate-x-1/2 bg-[#F5F5F7] sm:block" />
+          <article className="tour-card flex flex-col overflow-hidden rounded-3xl bg-gradient-to-b from-[#FF8A2B] to-[#E3600A] text-center">
+            <div className="px-3 pt-6 sm:px-12 sm:pt-12">
+              <h3 className="font-display text-lg font-bold leading-tight text-white sm:text-4xl">{c.collect.title}</h3>
+              <p className="mx-auto mt-2 max-w-md text-[13px] leading-snug text-white/90 sm:mt-4 sm:text-[17px] sm:leading-relaxed">{c.collect.text}</p>
             </div>
-            <div className="mt-10 flex justify-center">
+            <div className="mt-6 flex justify-center max-sm:[zoom:0.5] sm:mt-10">
               <div className="tour-float tour-float-2 -mb-40">
                 <IPhoneFrame src="/app-formulaire-client.jpg" alt={c.collect.alt} statusBarBg="#FBFBFB" />
               </div>
             </div>
           </article>
 
-          <article className="tour-card flex flex-col overflow-hidden rounded-[32px] bg-white text-center">
-            <div className="flex justify-center">
+          <article className="tour-card flex flex-col overflow-hidden rounded-3xl bg-white text-center">
+            <div className="flex justify-center max-sm:[zoom:0.5]">
               <div className="tour-float tour-float-3 -mt-44">
                 <IPhoneFrame src="/app-equipe-assignation.jpg" alt={c.assign.alt} statusBarBg="#757575" statusBarText="#FFFFFF" />
               </div>
             </div>
-            <div className="px-8 pb-12 pt-10 sm:px-12">
-              <h3 className="font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">{c.assign.title}</h3>
-              <p className="mx-auto mt-4 max-w-md text-[17px] leading-relaxed text-[#6E6E73]">{c.assign.text}</p>
+            <div className="px-3 pb-6 pt-5 sm:px-12 sm:pb-12 sm:pt-10">
+              <h3 className="font-display text-lg font-bold leading-tight text-ink sm:text-4xl">{c.assign.title}</h3>
+              <p className="mx-auto mt-2 max-w-md text-[13px] leading-snug text-[#6E6E73] sm:mt-4 sm:text-[17px] sm:leading-relaxed">{c.assign.text}</p>
             </div>
           </article>
         </div>

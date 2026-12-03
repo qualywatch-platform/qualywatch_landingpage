@@ -53,12 +53,12 @@ export function ApiAccess({ locale = "fr" }: { locale?: Locale }) {
 
         <div className="mt-14 grid gap-12 lg:mt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
           <div>
-            <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+            <ul className="grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-8 sm:gap-y-10">
               {c.features.map((f) => (
-                <li key={f.label} className="flex flex-col gap-3">
+                <li key={f.label} className="flex flex-col gap-2 sm:gap-3">
                   <IconTile icon={f.icon} />
-                  <div className="font-display mt-1 text-base font-semibold text-text">{f.label}</div>
-                  <div className="text-sm leading-relaxed text-text-dim">{f.desc}</div>
+                  <div className="font-display mt-1 text-[15px] font-semibold leading-tight text-text sm:text-base">{f.label}</div>
+                  <div className="text-[13px] leading-snug text-text-dim sm:text-sm sm:leading-relaxed">{f.desc}</div>
                 </li>
               ))}
             </ul>

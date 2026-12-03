@@ -9,16 +9,16 @@ const contentByLocale = {
       </>
     ),
     quote:
-      "« J'ai vu trop d'entreprises perdre leurs meilleurs clients sans le savoir. QualyWatch existe pour que ça n'arrive plus. »",
+      "« J'ai vu trop de clients rester sans réponse, et trop d'entreprises les perdre sans le savoir. QualyWatch existe pour que ça n'arrive plus. »",
     body: [
-      "Un client mécontent se plaint rarement : il s'en va. Puis il en parle autour de lui, laisse un avis négatif en ligne ou publie sur les réseaux sociaux. L'entreprise perd sa réputation en silence, sans avoir eu l'occasion de réagir.",
-      "QualyWatch n'est pas un énième formulaire. C'est l'outil qui transforme chaque avis en décision, et chaque client mécontent en client retenu.",
+      "Un client sans réponse ne relance pas : il s'en va. Une question restée en attente, une demande oubliée, une réclamation jamais traitée… Puis il en parle autour de lui, laisse un avis négatif en ligne ou publie sur les réseaux sociaux. L'entreprise perd sa réputation en silence, sans avoir eu l'occasion de réagir.",
+      "QualyWatch n'est pas un énième formulaire. C'est votre service client au complet : chaque avis, chaque demande, chaque réclamation arrive à la bonne équipe et est suivi jusqu'à sa résolution, pendant que le client est tenu informé. Chaque retour devient une décision, et chaque client mécontent, un client retenu.",
     ],
-    signature: "La satisfaction n'est pas un indicateur. C'est la promesse que vous tenez à vos clients.",
+    signature: "Un bon service client n'est pas un coût. C'est la promesse que vous tenez à vos clients.",
     role: "Fondatrice et CEO, QualyWatch",
     alt: "Aissatou Seye, fondatrice de QualyWatch",
     facts: [
-      { label: "Fondation", value: "2024" },
+      { label: "Fondation", value: "2026" },
       { label: "Conçu à", value: "Dakar" },
       { label: "Lancement", value: "2026" },
     ],
@@ -31,16 +31,16 @@ const contentByLocale = {
       </>
     ),
     quote:
-      "\"I've seen too many companies lose their best customers without ever knowing. QualyWatch exists so that it doesn't happen again.\"",
+      "\"I've seen too many customers left without an answer, and too many companies lose them without ever knowing. QualyWatch exists so that it doesn't happen again.\"",
     body: [
-      "An unhappy customer rarely complains: they just leave. Then they tell people around them, post a negative review online or share it on social media. The company loses its reputation in silence, with no chance to react.",
-      "QualyWatch isn't yet another form. It's the tool that turns every piece of feedback into a decision, and every unhappy customer into a retained one.",
+      "A customer who gets no answer doesn't follow up: they just leave. A question left pending, a forgotten request, a complaint never handled… Then they tell people around them, post a negative review online or share it on social media. The company loses its reputation in silence, with no chance to react.",
+      "QualyWatch isn't yet another form. It's your complete customer service: every review, request and complaint reaches the right team and is tracked until it's resolved, while the customer is kept informed. Every piece of feedback becomes a decision, and every unhappy customer a retained one.",
     ],
-    signature: "Satisfaction isn't a metric. It's the promise you keep to your customers.",
+    signature: "Great customer service isn't a cost. It's the promise you keep to your customers.",
     role: "Founder and CEO, QualyWatch",
     alt: "Aissatou Seye, founder of QualyWatch",
     facts: [
-      { label: "Founded", value: "2024" },
+      { label: "Founded", value: "2026" },
       { label: "Built in", value: "Dakar" },
       { label: "Launch", value: "2026" },
     ],

@@ -10,6 +10,7 @@ import { FeatureIndex } from "@/components/sections/FeatureIndex";
 import { Steps } from "@/components/sections/Steps";
 import { AppJourney } from "@/components/sections/AppJourney";
 import { Sectors } from "@/components/sections/Sectors";
+import { Clients } from "@/components/sections/Clients";
 import { ProductQR } from "@/components/sections/ProductQR";
 import { ApiAccess } from "@/components/sections/ApiAccess";
 import { Story } from "@/components/sections/Story";
@@ -51,6 +52,9 @@ export function LandingPage({ locale }: { locale: Locale }) {
         </SectionReveal>
         <SectionReveal delay={100}>
           <Sectors locale={locale} />
+        </SectionReveal>
+        <SectionReveal delay={80}>
+          <Clients locale={locale} />
         </SectionReveal>
         <SectionReveal delay={90}>
           <ProductQR locale={locale} />

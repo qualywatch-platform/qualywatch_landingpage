@@ -128,7 +128,7 @@ const structuredData = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        email: "aishaseye@qualywatch.com",
+        email: "contact@qualywatch.com",
         telephone: "+221 70 407 26 68",
         contactType: "customer support",
         areaServed: ["SN", "FR", "CI", "MA", "ML", "BJ", "TG", "GN"],

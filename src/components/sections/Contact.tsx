@@ -10,8 +10,8 @@ const channels = [
   {
     icon: Mail,
     label: "Email",
-    value: "aishaseye@qualywatch.com",
-    href: "mailto:aishaseye@qualywatch.com",
+    value: "contact@qualywatch.com",
+    href: "mailto:contact@qualywatch.com",
     note: "Réponse en moins de 24h ouvrées",
   },
   {
@@ -48,7 +48,7 @@ export function Contact({ locale = "fr" }: { locale?: "fr" | "en" }) {
     ].join("\n");
 
     const href =
-      "mailto:aishaseye@qualywatch.com" +
+      "mailto:contact@qualywatch.com" +
       `?subject=${encodeURIComponent(subject)}` +
       `&body=${encodeURIComponent(body)}`;
 

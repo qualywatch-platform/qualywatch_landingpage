@@ -91,13 +91,14 @@ export function ApiAccess({ locale = "fr" }: { locale?: Locale }) {
                 {"  "}-H <span className="text-[#F5C9A3]">&quot;Authorization: Bearer qw_…8a3f&quot;</span>
                 {"\n\n"}
                 <span className="text-white/50">{"{"}</span>
-                {"\n  "}&quot;data&quot;: [{"{"}
+                {"\n  "}&quot;success&quot;: <span className="text-[#F5C9A3]">true</span>,
+                {"\n  "}&quot;data&quot;: {"{"} &quot;items&quot;: [{"{"}
                 {"\n    "}&quot;reference&quot;: <span className="text-[#F5C9A3]">&quot;QW-2026-D5BF79&quot;</span>,
-                {"\n    "}&quot;type&quot;: <span className="text-[#F5C9A3]">&quot;negative&quot;</span>,
-                {"\n    "}&quot;service&quot;: <span className="text-[#F5C9A3]">&quot;Housekeeping&quot;</span>,
+                {"\n    "}&quot;type&quot;: <span className="text-[#F5C9A3]">&quot;negatif&quot;</span>,
+                {"\n    "}&quot;service&quot;: {"{"} &quot;name&quot;: <span className="text-[#F5C9A3]">&quot;Housekeeping&quot;</span> {"}"},
                 {"\n    "}&quot;status&quot;: <span className="text-[#F5C9A3]">&quot;in_progress&quot;</span>
                 {"\n  "}
-                {"}]"}
+                {"}], "}&quot;pagination&quot;: {"{ … } }"}
                 {"\n"}
                 <span className="text-white/50">{"}"}</span>
               </code>

@@ -750,7 +750,7 @@ export default function ApiDocsPage() {
                       },
                       {
                         name: "feedback.critical",
-                        desc: "Feedback flag critique (sentiment / mots-clés).",
+                        desc: "Réclamation notée 4 ou 5 (« En colère », « Très en colère »).",
                       },
                       {
                         name: "sla.breach",

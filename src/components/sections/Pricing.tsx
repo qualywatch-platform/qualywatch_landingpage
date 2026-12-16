@@ -26,7 +26,7 @@ const brandPlansByLocale: Record<Locale, (Plan & { href: "register" | "contact" 
       icon: Package,
       price: "50 000",
       cycle: "FCFA / mois",
-      limits: ["10 produits suivis", "1 000 retours produit / mois", "Managers illimités"],
+      limits: ["5 produits suivis", "1 000 retours produit / mois", "Managers illimités"],
       features: [
         "QR code par produit ou par gamme",
         "N° de lot, péremption et lieu d'achat",
@@ -73,7 +73,7 @@ const brandPlansByLocale: Record<Locale, (Plan & { href: "register" | "contact" 
       icon: Package,
       price: "50,000",
       cycle: "FCFA / month",
-      limits: ["10 tracked products", "1,000 product feedback / month", "Unlimited managers"],
+      limits: ["5 tracked products", "1,000 product feedback / month", "Unlimited managers"],
       features: [
         "QR code per product or per range",
         "Lot number, expiry date and place of purchase",

@@ -11,11 +11,10 @@ type ClientPhoto = {
   offset: string;
 };
 
-// The shop photo stands in for the two others until they arrive.
 const photos: ClientPhoto[] = [
   { src: "/client-commerce.jpg", icon: Store, note: "bottom-4 left-4", offset: "" },
-  { src: "/client-commerce.jpg", icon: Landmark, note: "top-4 right-4", offset: "sm:mt-16" },
-  { src: "/client-commerce.jpg", icon: Building2, note: "bottom-4 left-4", offset: "sm:mt-6" },
+  { src: "/client-agence.jpg", icon: Landmark, note: "bottom-4 right-4", offset: "sm:mt-16" },
+  { src: "/client-entreprise.jpg", icon: Building2, note: "bottom-4 left-4", offset: "sm:mt-6" },
 ];
 
 const contentByLocale = {
